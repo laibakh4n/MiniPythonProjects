@@ -1,0 +1,12 @@
+# ===========================================================================
+#                                    ACROYMS
+# ===========================================================================
+skip_words = {"and", "of", "the", "a", "an", "in"}
+s = str(input("Enter a Phrase : "))
+a = ""
+text = s.split()
+for word in text :
+    if word.lower() not in skip_words:
+        a+=(str(word[0]).upper()) 
+        # National Aeronautics and Space Administration
+print(a)

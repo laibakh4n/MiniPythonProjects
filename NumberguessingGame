@@ -1,0 +1,48 @@
+# ===========================================================================
+#                                    NUMBER GUESSING GAME
+# ===========================================================================
+import random
+n = random.randrange(1,100)
+guess = int ( input ( "Enter a number between 0 and 100 : ") ) 
+if guess >=100:
+    print("Enter no should be less than 100")
+elif guess < 1:
+    print("Enter no should be greater than 0")
+while n != guess:
+    if guess < n :
+        print(f"Your entered no is less than the target no.")
+        guess = int ( input ( "Enter a number between 1 and 100 : ") ) 
+        if guess >=100:
+            print("Enter no should be less than 100")
+        elif guess < 1:
+            print("Enter no should be greater than 0")
+    elif guess > n:
+        print(f"Your entered no is greater than the target no.")
+        guess = int ( input ( "Enter a number between 1 and 100 : ") ) 
+        if guess >=100:
+            print("Enter no should be less than 100")
+        elif guess < 1:
+            print("Enter no should be greater than 0")
+    else:
+        break           
+print("..........You got it .......")
+%%%
+n = random.randrange(1,100)
+while True:
+    try:
+        guess = int ( input ( "Enter a number between 0 and 100 : ") ) 
+        if guess < 1 :
+            print("Number should be greater than 0.")
+            continue
+        elif guess > 100 :
+            print("Number should be less than 100.")
+            continue
+        if guess < n :
+            print(" Too low! Try a higher number.")
+        elif guess > n :
+            print("Too high! Try a lower number.")
+        else:
+            print("You got it! The number was", n)
+            break
+    except ValueError:
+        print("Please enter a valid number.")
